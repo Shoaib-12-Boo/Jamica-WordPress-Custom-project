@@ -1,0 +1,4 @@
+#woocommerce-order-items #order_line_items .lmfwc-license-keys-show-all,
+#woocommerce-order-items #order_line_items .lmfwc-license-keys-hide-all{
+    display: none;
+}
